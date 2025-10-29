@@ -1,4 +1,4 @@
 version: v1
-name: buf.build/phillipmoyo/protos
+name: buf.build/phillipmoyo/tracker-protos
 deps:
   - buf.build/google/protobuf

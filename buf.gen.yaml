@@ -1,8 +1,10 @@
 version: v1
 plugins:
-  - plugin: buf.build/protocolbuffers/go
-    out: gen/go
-  - plugin: buf.build/grpc/go
-    out: gen/go
-  - plugin: buf.build/grpc/kotlin
-    out: gen/kotlin
+  - name: go
+    out: gen/go/grpc_models
+    opt: paths=source_relative
+    # generates Task messages from models/*.proto
+  - name: go-grpc
+    out: gen/go/grpc_services
+    opt: paths=source_relative
+    # generates TaskService gRPC interfaces from services/*.proto

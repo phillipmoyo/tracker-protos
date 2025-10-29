@@ -1,0 +1,15 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Environment-dependent path to Maven home directory
+/mavenHomeManager.xml
+
+# Buf-generated files
+/gen/
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/

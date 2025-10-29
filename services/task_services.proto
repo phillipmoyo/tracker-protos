@@ -1,0 +1,41 @@
+syntax = "proto3";
+package task_services.v1;
+option go_package = "github.com/phillipmoyo/protos/gen/go/grpc_services;grpc_services";
+
+import "models/task_models.proto";
+import "google/protobuf/empty.proto";
+
+service TaskService {
+  rpc CreateTask (CreateTaskRequest) returns (CreateTaskResponse);
+  rpc UpdateTask (UpdateTaskRequest) returns (UpdateTaskResponse);
+  rpc DeleteTask (DeleteTaskRequest) returns (google.protobuf.Empty);
+  rpc Tasks (google.protobuf.Empty) returns (TasksResponse);
+}
+
+message CreateTaskRequest {
+  task_models.Task task = 1;
+}
+
+message CreateTaskResponse {
+  task_models.Task task = 1;
+}
+
+message UpdateTaskRequest {
+  task_models.Task task = 1;
+}
+
+message UpdateTaskResponse {
+  task_models.Task task = 1;
+}
+
+message DeleteTaskRequest {
+  task_models.Task task = 1;
+}
+
+message DeleteTaskResponse {
+  task_models.Task task = 1;
+}
+
+message TasksResponse {
+  repeated task_models.Task tasks = 1;
+}

@@ -1,0 +1,4 @@
+version: v1
+name: buf.build/phillipmoyo/protos
+deps:
+  - buf.build/google/protobuf

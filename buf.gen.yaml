@@ -3,7 +3,7 @@ plugins:
   - name: go
     out: gen/go/grpc_models
     opt: paths=source_relative
-    # generates Task messages from models/*.proto
+    # generate Task messages from models/*.proto
   - name: go-grpc
     out: gen/go/grpc_services
     opt: paths=source_relative
